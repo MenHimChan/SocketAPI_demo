@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/home/cat/code/SocketAPI_demo/build",
+  "command": "/usr/bin/g++    -g   -std=gnu++11 -o CMakeFiles/client.dir/client.cpp.o -c /home/cat/code/SocketAPI_demo/client.cpp",
+  "file": "/home/cat/code/SocketAPI_demo/client.cpp"
+},
+{
+  "directory": "/home/cat/code/SocketAPI_demo/build",
+  "command": "/usr/bin/g++    -g   -std=gnu++11 -o CMakeFiles/server.dir/server.cpp.o -c /home/cat/code/SocketAPI_demo/server.cpp",
+  "file": "/home/cat/code/SocketAPI_demo/server.cpp"
+}
+]
