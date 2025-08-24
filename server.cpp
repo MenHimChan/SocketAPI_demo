@@ -24,7 +24,7 @@ int main() {
     sockaddr_in server_addr = {};                // IPv4 地址/端口，
     server_addr.sin_family = AF_INET;                   // 指定地址族为 IPv4
     server_addr.sin_addr.s_addr = INADDR_ANY;           // 监听所有链接请求
-    server_addr.sin_port = htons(11451);                 // 主机字节序的端口号 9999 转为网络字节
+    server_addr.sin_port = htons(11451);                // 主机字节序的端口号 9999 转为网络字节
 
     // 3. 绑定socket和服务端口号
     // 在bind之前设置 SO_REUSEADDR，避免快速重启时报 "Address already in use"
