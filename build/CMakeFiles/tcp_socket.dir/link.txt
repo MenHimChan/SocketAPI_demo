@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtcp_socket.a  CMakeFiles/tcp_socket.dir/src/tcp_socket.cpp.o
+/usr/bin/ranlib libtcp_socket.a

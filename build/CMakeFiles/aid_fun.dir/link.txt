@@ -1,0 +1,2 @@
+/usr/bin/ar qc libaid_fun.a  CMakeFiles/aid_fun.dir/src/aid_fun.cpp.o
+/usr/bin/ranlib libaid_fun.a

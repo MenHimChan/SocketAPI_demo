@@ -111,6 +111,45 @@ depend:
 .PHONY : depend
 
 #=============================================================================
+# Target rules for targets named main
+
+# Build rule for target.
+main: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 main
+.PHONY : main
+
+# fast build rule for target.
+main/fast:
+	$(MAKE) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/build
+.PHONY : main/fast
+
+#=============================================================================
+# Target rules for targets named aid_fun
+
+# Build rule for target.
+aid_fun: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 aid_fun
+.PHONY : aid_fun
+
+# fast build rule for target.
+aid_fun/fast:
+	$(MAKE) -f CMakeFiles/aid_fun.dir/build.make CMakeFiles/aid_fun.dir/build
+.PHONY : aid_fun/fast
+
+#=============================================================================
+# Target rules for targets named tcp_socket
+
+# Build rule for target.
+tcp_socket: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 tcp_socket
+.PHONY : tcp_socket
+
+# fast build rule for target.
+tcp_socket/fast:
+	$(MAKE) -f CMakeFiles/tcp_socket.dir/build.make CMakeFiles/tcp_socket.dir/build
+.PHONY : tcp_socket/fast
+
+#=============================================================================
 # Target rules for targets named client
 
 # Build rule for target.
@@ -120,7 +159,7 @@ client: cmake_check_build_system
 
 # fast build rule for target.
 client/fast:
-	$(MAKE) -f CMakeFiles/client.dir/build.make CMakeFiles/client.dir/build
+	$(MAKE) -f demo/CMakeFiles/client.dir/build.make demo/CMakeFiles/client.dir/build
 .PHONY : client/fast
 
 #=============================================================================
@@ -133,62 +172,89 @@ server: cmake_check_build_system
 
 # fast build rule for target.
 server/fast:
-	$(MAKE) -f CMakeFiles/server.dir/build.make CMakeFiles/server.dir/build
+	$(MAKE) -f demo/CMakeFiles/server.dir/build.make demo/CMakeFiles/server.dir/build
 .PHONY : server/fast
 
-client.o: client.cpp.o
+src/aid_fun.o: src/aid_fun.cpp.o
 
-.PHONY : client.o
-
-# target to build an object file
-client.cpp.o:
-	$(MAKE) -f CMakeFiles/client.dir/build.make CMakeFiles/client.dir/client.cpp.o
-.PHONY : client.cpp.o
-
-client.i: client.cpp.i
-
-.PHONY : client.i
-
-# target to preprocess a source file
-client.cpp.i:
-	$(MAKE) -f CMakeFiles/client.dir/build.make CMakeFiles/client.dir/client.cpp.i
-.PHONY : client.cpp.i
-
-client.s: client.cpp.s
-
-.PHONY : client.s
-
-# target to generate assembly for a file
-client.cpp.s:
-	$(MAKE) -f CMakeFiles/client.dir/build.make CMakeFiles/client.dir/client.cpp.s
-.PHONY : client.cpp.s
-
-server.o: server.cpp.o
-
-.PHONY : server.o
+.PHONY : src/aid_fun.o
 
 # target to build an object file
-server.cpp.o:
-	$(MAKE) -f CMakeFiles/server.dir/build.make CMakeFiles/server.dir/server.cpp.o
-.PHONY : server.cpp.o
+src/aid_fun.cpp.o:
+	$(MAKE) -f CMakeFiles/aid_fun.dir/build.make CMakeFiles/aid_fun.dir/src/aid_fun.cpp.o
+.PHONY : src/aid_fun.cpp.o
 
-server.i: server.cpp.i
+src/aid_fun.i: src/aid_fun.cpp.i
 
-.PHONY : server.i
+.PHONY : src/aid_fun.i
 
 # target to preprocess a source file
-server.cpp.i:
-	$(MAKE) -f CMakeFiles/server.dir/build.make CMakeFiles/server.dir/server.cpp.i
-.PHONY : server.cpp.i
+src/aid_fun.cpp.i:
+	$(MAKE) -f CMakeFiles/aid_fun.dir/build.make CMakeFiles/aid_fun.dir/src/aid_fun.cpp.i
+.PHONY : src/aid_fun.cpp.i
 
-server.s: server.cpp.s
+src/aid_fun.s: src/aid_fun.cpp.s
 
-.PHONY : server.s
+.PHONY : src/aid_fun.s
 
 # target to generate assembly for a file
-server.cpp.s:
-	$(MAKE) -f CMakeFiles/server.dir/build.make CMakeFiles/server.dir/server.cpp.s
-.PHONY : server.cpp.s
+src/aid_fun.cpp.s:
+	$(MAKE) -f CMakeFiles/aid_fun.dir/build.make CMakeFiles/aid_fun.dir/src/aid_fun.cpp.s
+.PHONY : src/aid_fun.cpp.s
+
+src/main.o: src/main.cpp.o
+
+.PHONY : src/main.o
+
+# target to build an object file
+src/main.cpp.o:
+	$(MAKE) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/main.cpp.o
+.PHONY : src/main.cpp.o
+
+src/main.i: src/main.cpp.i
+
+.PHONY : src/main.i
+
+# target to preprocess a source file
+src/main.cpp.i:
+	$(MAKE) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/main.cpp.i
+.PHONY : src/main.cpp.i
+
+src/main.s: src/main.cpp.s
+
+.PHONY : src/main.s
+
+# target to generate assembly for a file
+src/main.cpp.s:
+	$(MAKE) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/main.cpp.s
+.PHONY : src/main.cpp.s
+
+src/tcp_socket.o: src/tcp_socket.cpp.o
+
+.PHONY : src/tcp_socket.o
+
+# target to build an object file
+src/tcp_socket.cpp.o:
+	$(MAKE) -f CMakeFiles/tcp_socket.dir/build.make CMakeFiles/tcp_socket.dir/src/tcp_socket.cpp.o
+.PHONY : src/tcp_socket.cpp.o
+
+src/tcp_socket.i: src/tcp_socket.cpp.i
+
+.PHONY : src/tcp_socket.i
+
+# target to preprocess a source file
+src/tcp_socket.cpp.i:
+	$(MAKE) -f CMakeFiles/tcp_socket.dir/build.make CMakeFiles/tcp_socket.dir/src/tcp_socket.cpp.i
+.PHONY : src/tcp_socket.cpp.i
+
+src/tcp_socket.s: src/tcp_socket.cpp.s
+
+.PHONY : src/tcp_socket.s
+
+# target to generate assembly for a file
+src/tcp_socket.cpp.s:
+	$(MAKE) -f CMakeFiles/tcp_socket.dir/build.make CMakeFiles/tcp_socket.dir/src/tcp_socket.cpp.s
+.PHONY : src/tcp_socket.cpp.s
 
 # Help Target
 help:
@@ -198,14 +264,20 @@ help:
 	@echo "... depend"
 	@echo "... rebuild_cache"
 	@echo "... edit_cache"
+	@echo "... main"
+	@echo "... aid_fun"
+	@echo "... tcp_socket"
 	@echo "... client"
 	@echo "... server"
-	@echo "... client.o"
-	@echo "... client.i"
-	@echo "... client.s"
-	@echo "... server.o"
-	@echo "... server.i"
-	@echo "... server.s"
+	@echo "... src/aid_fun.o"
+	@echo "... src/aid_fun.i"
+	@echo "... src/aid_fun.s"
+	@echo "... src/main.o"
+	@echo "... src/main.i"
+	@echo "... src/main.s"
+	@echo "... src/tcp_socket.o"
+	@echo "... src/tcp_socket.i"
+	@echo "... src/tcp_socket.s"
 .PHONY : help
 
 

@@ -53,75 +53,181 @@ CMAKE_BINARY_DIR = /home/cat/code/SocketAPI_demo/build
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/client.dir/all
-all: CMakeFiles/server.dir/all
+all: CMakeFiles/main.dir/all
+all: CMakeFiles/aid_fun.dir/all
+all: CMakeFiles/tcp_socket.dir/all
+all: demo/all
 
 .PHONY : all
 
 # The main recursive "preinstall" target.
-preinstall:
+preinstall: demo/preinstall
 
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean: CMakeFiles/client.dir/clean
-clean: CMakeFiles/server.dir/clean
+clean: CMakeFiles/main.dir/clean
+clean: CMakeFiles/aid_fun.dir/clean
+clean: CMakeFiles/tcp_socket.dir/clean
+clean: demo/clean
 
 .PHONY : clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/client.dir
+# Directory level rules for directory demo
+
+# Recursive "all" directory target.
+demo/all: demo/CMakeFiles/client.dir/all
+demo/all: demo/CMakeFiles/server.dir/all
+
+.PHONY : demo/all
+
+# Recursive "preinstall" directory target.
+demo/preinstall:
+
+.PHONY : demo/preinstall
+
+# Recursive "clean" directory target.
+demo/clean: demo/CMakeFiles/client.dir/clean
+demo/clean: demo/CMakeFiles/server.dir/clean
+
+.PHONY : demo/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/main.dir
 
 # All Build rule for target.
-CMakeFiles/client.dir/all:
-	$(MAKE) -f CMakeFiles/client.dir/build.make CMakeFiles/client.dir/depend
-	$(MAKE) -f CMakeFiles/client.dir/build.make CMakeFiles/client.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/cat/code/SocketAPI_demo/build/CMakeFiles --progress-num=1,2 "Built target client"
-.PHONY : CMakeFiles/client.dir/all
+CMakeFiles/main.dir/all: CMakeFiles/tcp_socket.dir/all
+CMakeFiles/main.dir/all: CMakeFiles/aid_fun.dir/all
+	$(MAKE) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/depend
+	$(MAKE) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/cat/code/SocketAPI_demo/build/CMakeFiles --progress-num=5,6 "Built target main"
+.PHONY : CMakeFiles/main.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/client.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/cat/code/SocketAPI_demo/build/CMakeFiles 2
-	$(MAKE) -f CMakeFiles/Makefile2 CMakeFiles/client.dir/all
+CMakeFiles/main.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/cat/code/SocketAPI_demo/build/CMakeFiles 6
+	$(MAKE) -f CMakeFiles/Makefile2 CMakeFiles/main.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/cat/code/SocketAPI_demo/build/CMakeFiles 0
-.PHONY : CMakeFiles/client.dir/rule
+.PHONY : CMakeFiles/main.dir/rule
 
 # Convenience name for target.
-client: CMakeFiles/client.dir/rule
+main: CMakeFiles/main.dir/rule
+
+.PHONY : main
+
+# clean rule for target.
+CMakeFiles/main.dir/clean:
+	$(MAKE) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/clean
+.PHONY : CMakeFiles/main.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/aid_fun.dir
+
+# All Build rule for target.
+CMakeFiles/aid_fun.dir/all:
+	$(MAKE) -f CMakeFiles/aid_fun.dir/build.make CMakeFiles/aid_fun.dir/depend
+	$(MAKE) -f CMakeFiles/aid_fun.dir/build.make CMakeFiles/aid_fun.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/cat/code/SocketAPI_demo/build/CMakeFiles --progress-num=1,2 "Built target aid_fun"
+.PHONY : CMakeFiles/aid_fun.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/aid_fun.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/cat/code/SocketAPI_demo/build/CMakeFiles 2
+	$(MAKE) -f CMakeFiles/Makefile2 CMakeFiles/aid_fun.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/cat/code/SocketAPI_demo/build/CMakeFiles 0
+.PHONY : CMakeFiles/aid_fun.dir/rule
+
+# Convenience name for target.
+aid_fun: CMakeFiles/aid_fun.dir/rule
+
+.PHONY : aid_fun
+
+# clean rule for target.
+CMakeFiles/aid_fun.dir/clean:
+	$(MAKE) -f CMakeFiles/aid_fun.dir/build.make CMakeFiles/aid_fun.dir/clean
+.PHONY : CMakeFiles/aid_fun.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/tcp_socket.dir
+
+# All Build rule for target.
+CMakeFiles/tcp_socket.dir/all:
+	$(MAKE) -f CMakeFiles/tcp_socket.dir/build.make CMakeFiles/tcp_socket.dir/depend
+	$(MAKE) -f CMakeFiles/tcp_socket.dir/build.make CMakeFiles/tcp_socket.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/cat/code/SocketAPI_demo/build/CMakeFiles --progress-num=9,10 "Built target tcp_socket"
+.PHONY : CMakeFiles/tcp_socket.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/tcp_socket.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/cat/code/SocketAPI_demo/build/CMakeFiles 2
+	$(MAKE) -f CMakeFiles/Makefile2 CMakeFiles/tcp_socket.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/cat/code/SocketAPI_demo/build/CMakeFiles 0
+.PHONY : CMakeFiles/tcp_socket.dir/rule
+
+# Convenience name for target.
+tcp_socket: CMakeFiles/tcp_socket.dir/rule
+
+.PHONY : tcp_socket
+
+# clean rule for target.
+CMakeFiles/tcp_socket.dir/clean:
+	$(MAKE) -f CMakeFiles/tcp_socket.dir/build.make CMakeFiles/tcp_socket.dir/clean
+.PHONY : CMakeFiles/tcp_socket.dir/clean
+
+#=============================================================================
+# Target rules for target demo/CMakeFiles/client.dir
+
+# All Build rule for target.
+demo/CMakeFiles/client.dir/all:
+	$(MAKE) -f demo/CMakeFiles/client.dir/build.make demo/CMakeFiles/client.dir/depend
+	$(MAKE) -f demo/CMakeFiles/client.dir/build.make demo/CMakeFiles/client.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/cat/code/SocketAPI_demo/build/CMakeFiles --progress-num=3,4 "Built target client"
+.PHONY : demo/CMakeFiles/client.dir/all
+
+# Build rule for subdir invocation for target.
+demo/CMakeFiles/client.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/cat/code/SocketAPI_demo/build/CMakeFiles 2
+	$(MAKE) -f CMakeFiles/Makefile2 demo/CMakeFiles/client.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/cat/code/SocketAPI_demo/build/CMakeFiles 0
+.PHONY : demo/CMakeFiles/client.dir/rule
+
+# Convenience name for target.
+client: demo/CMakeFiles/client.dir/rule
 
 .PHONY : client
 
 # clean rule for target.
-CMakeFiles/client.dir/clean:
-	$(MAKE) -f CMakeFiles/client.dir/build.make CMakeFiles/client.dir/clean
-.PHONY : CMakeFiles/client.dir/clean
+demo/CMakeFiles/client.dir/clean:
+	$(MAKE) -f demo/CMakeFiles/client.dir/build.make demo/CMakeFiles/client.dir/clean
+.PHONY : demo/CMakeFiles/client.dir/clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/server.dir
+# Target rules for target demo/CMakeFiles/server.dir
 
 # All Build rule for target.
-CMakeFiles/server.dir/all:
-	$(MAKE) -f CMakeFiles/server.dir/build.make CMakeFiles/server.dir/depend
-	$(MAKE) -f CMakeFiles/server.dir/build.make CMakeFiles/server.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/cat/code/SocketAPI_demo/build/CMakeFiles --progress-num=3,4 "Built target server"
-.PHONY : CMakeFiles/server.dir/all
+demo/CMakeFiles/server.dir/all:
+	$(MAKE) -f demo/CMakeFiles/server.dir/build.make demo/CMakeFiles/server.dir/depend
+	$(MAKE) -f demo/CMakeFiles/server.dir/build.make demo/CMakeFiles/server.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/cat/code/SocketAPI_demo/build/CMakeFiles --progress-num=7,8 "Built target server"
+.PHONY : demo/CMakeFiles/server.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/server.dir/rule: cmake_check_build_system
+demo/CMakeFiles/server.dir/rule: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/cat/code/SocketAPI_demo/build/CMakeFiles 2
-	$(MAKE) -f CMakeFiles/Makefile2 CMakeFiles/server.dir/all
+	$(MAKE) -f CMakeFiles/Makefile2 demo/CMakeFiles/server.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/cat/code/SocketAPI_demo/build/CMakeFiles 0
-.PHONY : CMakeFiles/server.dir/rule
+.PHONY : demo/CMakeFiles/server.dir/rule
 
 # Convenience name for target.
-server: CMakeFiles/server.dir/rule
+server: demo/CMakeFiles/server.dir/rule
 
 .PHONY : server
 
 # clean rule for target.
-CMakeFiles/server.dir/clean:
-	$(MAKE) -f CMakeFiles/server.dir/build.make CMakeFiles/server.dir/clean
-.PHONY : CMakeFiles/server.dir/clean
+demo/CMakeFiles/server.dir/clean:
+	$(MAKE) -f demo/CMakeFiles/server.dir/build.make demo/CMakeFiles/server.dir/clean
+.PHONY : demo/CMakeFiles/server.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

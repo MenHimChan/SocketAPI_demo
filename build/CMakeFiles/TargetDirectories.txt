@@ -1,4 +1,9 @@
 /home/cat/code/SocketAPI_demo/build/CMakeFiles/rebuild_cache.dir
 /home/cat/code/SocketAPI_demo/build/CMakeFiles/edit_cache.dir
-/home/cat/code/SocketAPI_demo/build/CMakeFiles/client.dir
-/home/cat/code/SocketAPI_demo/build/CMakeFiles/server.dir
+/home/cat/code/SocketAPI_demo/build/CMakeFiles/main.dir
+/home/cat/code/SocketAPI_demo/build/CMakeFiles/aid_fun.dir
+/home/cat/code/SocketAPI_demo/build/CMakeFiles/tcp_socket.dir
+/home/cat/code/SocketAPI_demo/build/demo/CMakeFiles/rebuild_cache.dir
+/home/cat/code/SocketAPI_demo/build/demo/CMakeFiles/edit_cache.dir
+/home/cat/code/SocketAPI_demo/build/demo/CMakeFiles/client.dir
+/home/cat/code/SocketAPI_demo/build/demo/CMakeFiles/server.dir

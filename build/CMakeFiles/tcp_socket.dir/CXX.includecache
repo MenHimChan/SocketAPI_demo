@@ -1,0 +1,36 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../includes/aid_fun.h
+iostream
+-
+string
+-
+
+../includes/tcp_socket.h
+iostream
+-
+sys/socket.h
+-
+netinet/in.h
+-
+unistd.h
+-
+arpa/inet.h
+-
+cstring
+-
+sstream
+-
+
+/home/cat/code/SocketAPI_demo/src/tcp_socket.cpp
+tcp_socket.h
+-
+aid_fun.h
+-
+

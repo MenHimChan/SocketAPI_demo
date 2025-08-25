@@ -1,0 +1,18 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../includes/aid_fun.h
+iostream
+-
+string
+-
+
+/home/cat/code/SocketAPI_demo/src/aid_fun.cpp
+aid_fun.h
+/home/cat/code/SocketAPI_demo/src/aid_fun.h
+
